@@ -1,0 +1,21 @@
+body {
+    background: #f9f9f9;
+    color: #222;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+main {
+    margin: 2rem auto;
+    width: min(60%, 700px);
+}
+
+h1 {
+    text-align: center;
+}
+
+#invoice-container {
+    border: 1px solid #ccc;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
